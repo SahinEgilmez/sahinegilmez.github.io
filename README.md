@@ -5,6 +5,7 @@ Personal web site
 
 - Policy directory: `https://sahinegilmez.github.io/privacy_policies/`
 - Şiirhane: `https://sahinegilmez.github.io/privacy_policies/siirhane/`
+- Skyfold: Arrow Puzzle: `https://sahinegilmez.github.io/privacy_policies/skyfold/`
 - Math Puzzle: `https://sahinegilmez.github.io/privacy_policies/math-puzzle/`
 - SOS Game: `https://sahinegilmez.github.io/privacy_policies/sos-game/`
 - AR Ingilizce: `https://sahinegilmez.github.io/privacy_policies/ar-ingilizce/`
