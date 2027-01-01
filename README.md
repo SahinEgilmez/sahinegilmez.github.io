@@ -17,6 +17,7 @@ To add another application, create `privacy_policies/<app-name>/index.html` and 
 
 - Terms directory: `https://sahinegilmez.github.io/terms_of_use/`
 - Şiirhane: `https://sahinegilmez.github.io/terms_of_use/siirhane/`
+- Skyfold: Arrow Puzzle: `https://sahinegilmez.github.io/terms_of_use/skyfold/`
 
 To add another application, create `terms_of_use/<app-name>/index.html` and add its link to `terms_of_use/index.html`.
 
